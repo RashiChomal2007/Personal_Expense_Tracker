@@ -1,0 +1,18 @@
+# Python temporary files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Private environment files
+.env
+.env.*
+
+# Temporary files
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db

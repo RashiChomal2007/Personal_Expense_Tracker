@@ -1,0 +1,11 @@
+step_order,operation,affected_records,action_taken
+1,Load raw expenses,600,Loaded raw records from data/raw/expenses.csv
+2,Remove exact duplicate rows,18,Removed 18 exact duplicate rows (kept first occurrence)
+3,Standardise category casing and whitespace,16,Trimmed whitespace and applied Title Case to category values
+4,Standardise missing and uncategorised values,14,Converted 8 missing and 6 uncategorised/unknown entries to 'Uncategorised' (18 total 'Uncategorised' rows)
+5,Fill missing descriptions,8,Replaced missing descriptions with 'No description'
+6,Validate transaction_date,10,Moved rows with missing or invalid dates to expenses_rejected.csv
+7,Validate amount,12,"Moved rows with non-numeric, missing, zero, or negative amounts to expenses_rejected.csv"
+8,Validate payment_method and transaction_type,0,Checked against allowed payment methods and types; preserved 28 valid Refund and 532 valid Expense records
+9,Separate valid and rejected records,22,Saved 560 valid rows to expenses_clean.csv and 22 rejected rows to expenses_rejected.csv
+10,Validate and copy monthly budgets,12,Validated 12 clean budget records and saved to monthly_budgets_clean.csv
