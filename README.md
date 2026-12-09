@@ -170,6 +170,28 @@ Run automated tests:
 python -m unittest discover -s tests -v
 ```
 
+
+### Run the Streamlit Dashboard
+
+Install Streamlit:
+
+```bash
+pip install streamlit
+```
+
+Launch the website:
+
+```bash
+python -m streamlit run app/dashboard.py
+```
+
+The dashboard will open in your browser at:
+
+```text
+http://localhost:8501
+```
+
+
 ## 7. Oracle SQL and Database Design
 
 The project uses a six-table Star Schema.
